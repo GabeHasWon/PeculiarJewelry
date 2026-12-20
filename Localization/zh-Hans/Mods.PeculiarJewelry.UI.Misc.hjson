@@ -1,7 +1,7 @@
 CutJewels: 切割珠宝
 SetJewels: 镶嵌珠宝
 Path: 亵渎之路
-// Examination: Examination
+Examination: 鉴定
 # Desecration stuff
 GiveUp: 放弃
 Confirm: 确认
@@ -11,48 +11,48 @@ AreYouSure: 你确定吗？
 TotalProfanity: 总宇宙亵渎值：
 EnemyLoot: 敌人掉落物
 JewelTiers: 珠宝等级
-// Craft: Craft
-// Material: Material
-// Type: Type
-/* DesecrationHelp:
+Craft: 制作
+Material: 材料
+Type: 类型
+DesecrationHelp:
 	'''
-	[c/B74646:Desecration] allows you to buff enemies, bosses and nerf yourself in order to get greater rewards.
-	Specifically, bosses will drop [c/B74646:SIGNIFICANTLY] more items and stronger jewels.
-	Increasing [c/B74646:any] Desecration will increase your Profanity and apply its effect.
-	[c/b74646:Removing] any Desecrations will cost an ever increasing amount of money, so be careful!
-	''' */
+	[c/B74646:亵渎]允许你强化敌人和 Boss，并削弱自己，以换取更丰厚的奖励。
+	具体来说，Boss 会掉落[c/B74646:显著]更多的物品和更强大的宝石。
+	提升[c/B74646:任意]亵渎都会增加你的亵渎值，并施加对应效果。
+	[c/b74646:移除]任意亵渎都需要支付不断增加的金钱，务必谨慎！
+	'''
 # Storage stuff
-// StorageTitle: Jewelry Storage
-// Search: Search
-// OrderBy: "Order by: "
+StorageTitle: 珠宝储存
+Search: 搜索
+OrderBy: "排序方式："
 
 OrderType: {
-	// Default: Default
-	// Material: Material
-	// Tier: Tier
-	// CutsRemaining: Cuts Remaining
-	// MainStat: Main Stat
-	// SuccessfulCuts: Successful Cuts
-	// JewelryQuality: Jewelry Quality
-	// DustCost: Dust Cost
+	Default: 默认
+	Material: 材料
+	Tier: 级别
+	CutsRemaining: 剩余切割次数
+	MainStat: 主要属性
+	SuccessfulCuts: 成功切割次数
+	JewelryQuality: 首饰品质
+	DustCost: 尘埃费用
 }
 
 SortType: {
-	// All: All
-	// Jewelry: Jewelry
-	// Jewel: Jewel
-	// Misc: Misc
+	All: 全部
+	Jewelry: 首饰
+	Jewel: 宝石
+	Misc: 其他
 }
 
-/* StorageHelp:
+StorageHelp:
 	'''
-	You can search in normal text, or with any of the following tags:
-	[c/AAFFAA:For jewelry]:
-	"material" - matches material, "jewelrytier" - matches jewelry tier
-	[c/AAFFAA:For jewels]:
-	"tier" - matches jewel tier, "cut" - matches cut count, "type" - matches jewelry type, major or minor - "sub" - matches any sub stat on the jewel, "successfulcuts" - matches successful cut count
-	[c/AAFFAA:For example:]
-	"material:iron jewelrytier:extravagant sub:vigor"
-	would get any extravagant iron jewelry with at least 1 sub of vigor in it.
-	All jewels set in jewelry will count for the search, even if you're searching by jewelry.
-	''' */
+	你可以输入普通文本搜索，也可以使用以下任意标签：
+	[c/AAFFAA:对于首饰]：
+	“material”——匹配材料；“jewelrytier”——匹配首饰级别。
+	[c/AAFFAA:对于宝石]：
+	“tier”——匹配宝石级别；“cut”——匹配切割次数；“type”——匹配首饰类型（主要或次级）；“sub”——匹配宝石上的任意次要属性；“successfulcuts”——匹配成功切割次数。
+	[c/AAFFAA:例如：]
+	“material:iron jewelrytier:extravagant sub:vigor”
+	可以找出任何至少带有1个活力次要属性的华贵铁质首饰。
+	即使你正在搜索首饰，其中镶嵌的所有宝石也会计入搜索条件。
+	'''

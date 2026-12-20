@@ -6,24 +6,24 @@ Projectiles: {
 	Smoke.DisplayName: 烟雾
 	SoulProjectile.DisplayName: 灵魂
 	TriggerProj.DisplayName: 触发投射物
-	// SoulstoneWisp.DisplayName: Wisp
-	// SoulstoneProjectile.DisplayName: Soulstone Projectile
-	// BetrayalExplosion.DisplayName: Betrayal Explosion
-	// SpectroliteFairy.DisplayName: Spectrolite Fairy
-	// SpectroliteCactus.DisplayName: Spectrolite Cactus
-	// SpectroliteHeartSlime.DisplayName: Spectrolite Heart Slime
-	// SpectroliteCat.DisplayName: Spectrolite Cat
-	// SpectroliteBeetle.DisplayName: Spectrolite Beetle
-	// SpectroliteCreeper.DisplayName: Spectrolite Creeper
+	SoulstoneWisp.DisplayName: 灵魂之火
+	SoulstoneProjectile.DisplayName: 灵魂石射弹
+	BetrayalExplosion.DisplayName: 背叛爆炸
+	SpectroliteFairy.DisplayName: 光谱石妖精
+	SpectroliteCactus.DisplayName: 光谱石仙人掌
+	SpectroliteHeartSlime.DisplayName: 光谱石爱心史莱姆
+	SpectroliteCat.DisplayName: 光谱石猫
+	SpectroliteBeetle.DisplayName: 光谱石甲虫
+	SpectroliteCreeper.DisplayName: 光谱石爬行者
 }
 
 TierCutoffCondition: 仅来自{0}级或更高级别的袋子。
 OnceADay: 每天一次
 # The below is formatted like "30.15s left".
 StackableBuffTimeLeft: 秒剩余
-/* AmberCanUse:
+AmberCanUse:
 	'''
-	Holds one accessory.
-	Right click this item while holding an accesory to slot it in.
-	''' */
-// ShowNotice: (Show this to the Lapidarist!)
+	可收纳一件饰品。
+	手持饰品时右键点击此物品，即可将其嵌入。
+	'''
+ShowNotice: （把这个给宝石匠看看！）

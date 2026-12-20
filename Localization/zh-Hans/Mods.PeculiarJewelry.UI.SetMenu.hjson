@@ -5,15 +5,15 @@ Full: "[c/FF8888:珠宝首饰无法接受更多珠宝！]"
 Empty: 珠宝首饰没有镶嵌珠宝！
 Name: 镶嵌珠宝
 Jewelry: 珠宝首饰
-// NoJewelry: (No jewelry inserted)
+NoJewelry: （未放入首饰）
 Jewels: 珠宝
 SupportItems: 辅助物品
-/* Help:
+Help:
 	'''
-	[c/C04AF0:Jewelry] can hold a certain amount of jewels according to their quality:
-	Ordinary: 1, Pretty: 2, Elegant: 3, Elaborate: 4, and Extravagant: 5.
-	[c/C04AF0:Jewelry] can have however many Minor jewels you want, but only one Major jewel.
-	[c/C04AF0:Confirming] will set the jewels in and allow you to use the jewelry to its new potential.
-	If you wish to remove a jewel from jewelry, you can purchase various Pliers from the Lapidarist. 
-	The better the plier, the less likely ...[c/C04AF0:something bad]... will happen to the jewel.
-	''' */
+	[c/C04AF0:首饰]可根据品质容纳一定数量的宝石：
+	普通：1 颗；漂亮：2 颗；优雅：3 颗；精致：4 颗；华贵：5 颗。
+	[c/C04AF0:首饰]可以镶嵌任意数量的次级宝石，但只能镶嵌一颗主要宝石。
+	[c/C04AF0:确认]后会镶嵌宝石，让首饰发挥全新的潜力。
+	如果你想从首饰中取出宝石，可以从宝石匠处购买各种钳子。
+	钳子越好，宝石发生[c/C04AF0:意外]的可能性就越低。
+	'''

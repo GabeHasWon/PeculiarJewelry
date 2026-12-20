@@ -3,14 +3,14 @@ Main: 主
 Sub: 副
 //Used for tooltips
 TierTooltip: 第{0}级宝石
-CutsRemaining: 剩余{0}次切割
+CutsRemaining: "次切割剩余"
 HoldShift: 按住Shift键查看属性
-ChanceTo: 有{0}%的几率
+ChanceTo: "有{0}%的几率"
 // Custom tooltips
-// CatEyeMaterial: Grants 100% of a {0} bonus.
-// CatEyeHalf: Grants 50% of a {0} bonus.
-// SoulstoneClass: Ghosts count as [c/{0}:{1} damage]
-// SoulstoneDebuff: Adds {0}% of the [c/888888:{1} haunting] to enemies hit by the ghost
+CatEyeMaterial: 提供100%的{0}加成。
+CatEyeHalf: 提供50%的{0}加成。
+SoulstoneClass: 幽灵造成[c/{0}:{1}伤害]
+SoulstoneDebuff: 幽灵击中敌人时，附加{0}%的[c/888888:{1}缠身]效果
 
 TierPrefixes: {
 	Natural: 自然
@@ -62,87 +62,87 @@ TriggerContexts: {
 
 TriggerEffects: {
 	HealTrigger: {
-		// Name: Healing
-		// Description: heal {0} health.
+		Name: 治疗
+		Description: 恢复{0}点生命值。
 	}
 
 	ManaTrigger: {
-		// Name: Blessing
-		// Description: heal {0} mana.
+		Name: 祝福
+		Description: 恢复{0}点魔力。
 	}
 
 	ImmuneFrameTrigger: {
-		// Name: Immunity
-		// Description: gain {0} immune frames.
+		Name: 无敌
+		Description: 获得{0}帧无敌时间。
 	}
 
 	DamageTriggerConditional: {
-		// Name: Strength
-		// Description: Gain {0}% damage
+		Name: 力量
+		Description: 获得{0}%伤害加成
 	}
 
 	DamageTriggerInstant: {
-		// Name: Uproar
-		// Description: gain {0}% damage
+		Name: 激奋
+		Description: 获得{0}%伤害加成
 	}
 
 	DefenseTriggerConditional: {
-		// Name: Bulk
-		// Description: Gain {0} defense
+		Name: 体魄
+		Description: 获得{0}点防御力
 	}
 
 	DefenseTriggerInstant: {
-		// Name: Tenacity
-		// Description: gain {0} defense
+		Name: 坚韧
+		Description: 获得{0}点防御力
 	}
 
 	RegenTriggerConditional: {
-		// Name: Regrowth
-		// Description: Gain {0} life regen
+		Name: 再生
+		Description: 获得{0}点生命再生
 	}
 
 	RegenTriggerInstant: {
-		// Name: Blood
-		// Description: gain {0} life regen
+		Name: 鲜血
+		Description: 获得{0}点生命再生
 	}
 
 	CritTriggerConditional: {
-		// Name: Precision
-		// Description: Gain {0}% critical strike chance
+		Name: 精准
+		Description: 获得{0}%暴击率
 	}
 
 	CritTriggerInstant: {
-		// Name: Revenge
-		// Description: gain {0}% critical strike chance
+		Name: 复仇
+		Description: 获得{0}%暴击率
 	}
 
 	SpeedTriggerConditional: {
-		// Name: Swiftness
-		// Description: Gain {0}% movement speed
+		Name: 迅捷
+		Description: 获得{0}%移动速度
 	}
 
 	SpeedTriggerInstant: {
-		// Name: Reaction
-		// Description: gain {0}% movement speed
+		Name: 反应
+		Description: 获得{0}%移动速度
 	}
 
 	DodgeTrigger: {
-		// Name: Agility
-		// Description: gain {0}% chance to dodge
+		Name: 敏捷
+		Description: 获得{0}%闪避几率
 	}
 
 	SpawnProjTrigger: {
-		// Name: Range
-		// Description: spawn a projectile that deals {0} damage
+		Name: 远射
+		Description: 生成一个造成{0}点伤害的射弹
 	}
 
 	KBAndClearTrigger: {
-		// Name: Force
-		// Description: push back enemies and clear projectiles in a {0} tile radius
+		Name: 冲击力
+		Description: 击退敌人并清除{0}格半径内的射弹
 	}
 
 	DebuffWaveTrigger: {
-		// Name: Malady
-		// Description: inflict debuffs to enemies in a {0} half tile range for {0} seconds
+		Name: 疫病
+		Description: 使{0}半格范围内的敌人获得减益，持续{0}秒
 	}
 }

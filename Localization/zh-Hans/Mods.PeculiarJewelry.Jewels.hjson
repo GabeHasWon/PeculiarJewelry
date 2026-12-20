@@ -1,29 +1,29 @@
-// Of: " of "
+Of: " 之 "
 
 Prefixes: {
-	// Major: Major
-	// Minor: Minor
-	// Pure: Pure
-	// Full: Full
+	Major: 主要
+	Minor: 次级
+	Pure: 纯净
+	Full: 充盈
 }
 
 Titles: {
-	// Jewel: Jewel
-	// Impure: Impure Jewel
-	// Lucky: Lucky Jade
-	// Moonstone: Moonstone
-	// Amber: Amber
-	// Gelid: Gelid Jewel
-	// Ancient: Ancient Jewel
-	// Pearl: Pearl
-	// Opal: Opal
-	// CatEye: Cat's Eye
-	// Cursed: Cursed Jewel
-	// Soulstone: Soul Stone
-	// Spectrolite: Spectrolite
+	Jewel: 宝石
+	Impure: 不纯宝石
+	Lucky: 幸运玉
+	Moonstone: 月光石
+	Amber: 琥珀
+	Gelid: 冰寒宝石
+	Ancient: 远古宝石
+	Pearl: 珍珠
+	Opal: 欧泊
+	CatEye: 猫眼石
+	Cursed: 诅咒宝石
+	Soulstone: 灵魂石
+	Spectrolite: 光谱石
 }
 
 Misc: {
-	// MajorLuckBonus: +0.2 luck
-	// MinorLuckBonus: +0.1 luck
+	MajorLuckBonus: +0.2运气
+	MinorLuckBonus: +0.1运气
 }

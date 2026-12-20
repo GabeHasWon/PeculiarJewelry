@@ -74,31 +74,31 @@ SpeedTriggerBuff: {
 }
 
 AgonyDebuff: {
-	// DisplayName: Agony Debuff
-	// Description: Mods.PeculiarJewelry.Buffs.AgonyDebuff.Description
+	DisplayName: 痛苦减益
+	Description: 暂时受到双倍伤害
 }
 
 SacrificeDebuff: {
-	// DisplayName: Sacrifice Debuff
-	// Description: Mods.PeculiarJewelry.Buffs.SacrificeDebuff.Description
+	DisplayName: 献祭减益
+	Description: 按最大生命值的比例损失生命
 }
 
 TortureDebuff: {
-	// DisplayName: Torture Debuff
-	// Description: Mods.PeculiarJewelry.Buffs.TortureDebuff.Description
+	DisplayName: 折磨减益
+	Description: 造成的伤害显著降低
 }
 
 GriefDebuff: {
-	// DisplayName: Grief Debuff
-	// Description: Mods.PeculiarJewelry.Buffs.GriefDebuff.Description
+	DisplayName: 悲恸减益
+	Description: 短时间内为玩家恢复生命
 }
 
 PlagueDebuff: {
-	// DisplayName: Plague Debuff
-	// Description: Mods.PeculiarJewelry.Buffs.PlagueDebuff.Description
+	DisplayName: 瘟疫减益
+	Description: 移动速度显著降低
 }
 
 BetrayalDebuff: {
-	// DisplayName: Betrayal Debuff
-	// Description: Mods.PeculiarJewelry.Buffs.BetrayalDebuff.Description
+	DisplayName: 背叛减益
+	Description: 死亡时可能使附近的敌人爆炸
 }

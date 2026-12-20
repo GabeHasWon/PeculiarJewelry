@@ -1659,7 +1659,11 @@ AdamantiteBracelet: {
 
 TitaniumBracelet: {
 	DisplayName: 钛金手镯
-	Tooltip: "{BasicMaterialJew.elryBon.usesTooltip.}Titan {ium.1Set}"
+	Tooltip:
+		'''
+		{$BasicJewelry.Tooltip}
+		{$Material.Bonuses.Titanium.1Set}
+		'''
 }
 
 HallowedBracelet: {
@@ -2176,7 +2180,7 @@ LuminiteAnklet: {
 }
 
 How2GetRich: {
-	DisplayName: 快速致富手册
+	DisplayName: 快速致富 2
 	Tooltip:
 		'''
 		允许你手工制造任意品质的珠宝
@@ -2932,127 +2936,127 @@ NonaRadiantEcho: {
 }
 
 KeepsakeChest: {
-	// DisplayName: Keepsake Chest
-	/* Tooltip:
+	DisplayName: 纪念宝箱
+	Tooltip:
 		'''
-		Used to store an indefinite amount of Peculiar Jewelry items.
-		Dropping items in will add them to storage.
-		This storage is per-player, like Piggy Banks.
-		''' */
+		可储存不限数量的奇异珠宝物品。
+		放入物品即可将其添加到储存空间中。
+		与猪猪存钱罐一样，每位玩家拥有独立的储存空间。
+		'''
 }
 
 ImpureMajor: {
-	// DisplayName: Impure Major
-	// Tooltip: ""
+	DisplayName: 不纯主要宝石
+	Tooltip: ""
 }
 
 ImpureMinor: {
-	// DisplayName: Impure Minor
-	// Tooltip: ""
+	DisplayName: 不纯次级宝石
+	Tooltip: ""
 }
 
 MajorLucky: {
-	// DisplayName: Major Lucky
-	// Tooltip: ""
+	DisplayName: 主要幸运玉
+	Tooltip: ""
 }
 
 MinorLucky: {
-	// DisplayName: Minor Lucky
-	// Tooltip: ""
+	DisplayName: 次级幸运玉
+	Tooltip: ""
 }
 
 MajorMoonstone: {
-	// DisplayName: Major Moonstone
-	// Tooltip: ""
+	DisplayName: 主要月光石
+	Tooltip: ""
 }
 
 FullAmber: {
-	// DisplayName: Full Amber
-	// Tooltip: ""
+	DisplayName: 充盈琥珀
+	Tooltip: ""
 }
 
 PureAmber: {
-	// DisplayName: Pure Amber
-	// Tooltip: ""
+	DisplayName: 纯净琥珀
+	Tooltip: ""
 }
 
 MajorGelid: {
-	// DisplayName: Major Gelid
-	// Tooltip: ""
+	DisplayName: 主要冰寒宝石
+	Tooltip: ""
 }
 
 MinorGelid: {
-	// DisplayName: Minor Gelid
-	// Tooltip: ""
+	DisplayName: 次级冰寒宝石
+	Tooltip: ""
 }
 
 AncientMajor: {
-	// DisplayName: Ancient Major
-	// Tooltip: ""
+	DisplayName: 远古主要宝石
+	Tooltip: ""
 }
 
 AncientMinor: {
-	// DisplayName: Ancient Minor
-	// Tooltip: ""
+	DisplayName: 远古次级宝石
+	Tooltip: ""
 }
 
 MajorPearl: {
-	// DisplayName: Major Pearl
-	// Tooltip: ""
+	DisplayName: 主要珍珠
+	Tooltip: ""
 }
 
 MinorPearl: {
-	// DisplayName: Minor Pearl
-	// Tooltip: ""
+	DisplayName: 次级珍珠
+	Tooltip: ""
 }
 
 MajorOpal: {
-	// DisplayName: Major Opal
-	// Tooltip: ""
-	// SubstatOverrideLine: "Two substats will be "
+	DisplayName: 主要欧泊
+	Tooltip: ""
+	SubstatOverrideLine: "两个次要属性将被"
 }
 
 MinorOpal: {
-	// DisplayName: Minor Opal
-	// Tooltip: ""
+	DisplayName: 次级欧泊
+	Tooltip: ""
 }
 
 MinorCatEye: {
-	// DisplayName: Minor Cat Eye
-	// Tooltip: ""
+	DisplayName: 次级猫眼石
+	Tooltip: ""
 }
 
 MajorCatEye: {
-	// DisplayName: Major Cat Eye
-	// Tooltip: ""
+	DisplayName: 主要猫眼石
+	Tooltip: ""
 }
 
 MinorCursed: {
-	// DisplayName: Minor Cursed
-	// Tooltip: ""
+	DisplayName: 次级诅咒宝石
+	Tooltip: ""
 }
 
 MajorCursed: {
-	// DisplayName: Major Cursed
-	// Tooltip: ""
+	DisplayName: 主要诅咒宝石
+	Tooltip: ""
 }
 
 MajorSoulstone: {
-	// DisplayName: Major Soul Stone
-	// Tooltip: ""
+	DisplayName: 主要灵魂石
+	Tooltip: ""
 }
 
 MinorSoulstone: {
-	// DisplayName: Minor Soulstone
-	// Tooltip: ""
+	DisplayName: 次级灵魂石
+	Tooltip: ""
 }
 
 MajorSpectrolite: {
-	// DisplayName: Major Spectrolite
-	// Tooltip: ""
+	DisplayName: 主要光谱石
+	Tooltip: ""
 }
 
 MinorSpectrolite: {
-	// DisplayName: Minor Spectrolite
-	// Tooltip: ""
+	DisplayName: 次级光谱石
+	Tooltip: ""
 }

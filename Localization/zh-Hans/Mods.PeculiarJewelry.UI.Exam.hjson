@@ -1,32 +1,32 @@
 Help: {
-	// MajorJewel: Ah, a Major Jewel. These stones pack in way higher cut count, a trigger effect to spice up your weaponry, and also hold four sub stats at a time. However, only one can be set in jewelry. Personally, I find them to be a wonderful paper weight.
-	// MinorJewel: A demure Minor Jewel. While not as strong as a Major jewel, they are way easier to get your hands on, and can be fit as many times as you please per jewelry. Again, lower max sub stats - maximum two - and no trigger effect, but these come in handy.
-	// ImpureMajor: An [c/AAAAAA:Impure Major Jewel], I see. Impure sometimes is a negative, but it depends on how you see it here - these uncommon variants are the same as Major Jewels, aside from two facts. They can roll any stat of any class, and they are way less consistent in their upgrades. Sometimes, you'll get almost no bonus, and sometimes you'll get a big boost.
-	// ImpureMinor: "[c/AAAAAA:Impure Minor Jewel], hm? Much like its Major brother, these function the same as their regular Minor Jewel variants, but lack any exclusivity and are way more volatile in their upgrades. Nice if you want some extremely specific stat spread, and their chromatic colouration is truly gorgeous."
-	// MajorLucky: A [c/AAFFAA:Major Lucky Jade], one of my personal favorites. They grant you a small sum of luck per jewel - not much, but some - and just...work nicer. Cuts? Cheaper and easier. Removal from jewelry? Risk free. Stat upgrades? Better. What's to dislike? Other than these nicities, they're just another Major Jewel.
-	// MinorLucky: Nothing quite like a [c/AAFFAA:Minor Lucky Jade]. It's like a lucky charm, except very literally. A small bit of luck on the go, easier and cheaper cuts, trivial to take out of jewelry, slightly stronger benefits. A Minor Jewel just polished up - pun wholly intended - enough to be that much nicer.
-	// MajorMoonstone: A [c/9999AA:Major Moonstone]? How lovely. These, unlike normal jewels, conjures a couple of weapons that fight alongside you. It's a wide list of things, axes, dragons, crossbows, I don't remember - but it's all useful, and on such a pretty jewel to boot.
-	// PureAmber: Lucky you. A [c/DF7A02:Pure Amber] is such a precious stone. Don't ask how - I don't know why - but you can set in accessories into this gem. No matter the size, they'll fit. And once you set them into a nice piece of jewelry, you'll reap the benefits of that accessory. No polishing needed! These are such treats. Only one can be set in per jewelry, though.
-	// FullAmber: A not-so-pure Amber, the [c/DF7A02:Full Amber]. While its beauty is still near-unmatched, it does come in with the essence of an accessory already imbued within. From what I can tell, the world influences these - you can get some nice stuff in these. Otherwise, same as Pure Amber - no cuts, one per jewel.
-	// MajorGelid: The [c/AD01C4:Major Gelid] jewel, yes. These are peculiar, to be certain. MUCH, MUCH easier to cut, upgrade, all that. Simply molds to your liking in your hands. That being said, its effects are much, much weaker. They also take gel to improve. How does this work? I don't know. I just like how they look. Oh, these can only have one per jewelry too. A Major Jewels's a Major Jewel, gel or not.
-	// MinorGelid: A demure [c/AD01C4:Minor Gelid] jewel. Precious, subtle, but what a joy. As with their Major sisters, they are significantly easier to cut, upgrade and move around. They also just don't hold as much oomph as a normal Jewel. Building a jewel with Gel simply doesn't make as robust of a stone, hm?
-	// AncientMajor: Oh, my. An [c/9D9D9D:Ancient Major Jewel]? How exciting! I hesitate to even risk it...but alas, 'tis not mine. These treasures don't upgrade as much, and are MUCH harder to cut, but they improve so much on every success. The main stat goes up twice, AND upgrade a random sub stat. Every time. Worth the risk, I reckon. As with other Major jewels, one can be set per jewelry.
-	// AncientMinor: Stunning! An [c/9D9D9D:Ancient Minor Jewel] is nothing to scoff at. They're much harder to work with, I'll admit, with higher chance of failure and less max cuts. But every time they improve, their main stat goes up twice and a sub stat is upgraded. Every. Single. Time. It's incredible, and it gets everyone at the get together talking.
-	// MajorPearl: Everyone loves the classic [c/C2E1FF:Major Pearl]! These beauties store in three different trigger effects at once instead of stats. That being said, you can still polish them up - and benefit the trigger effect at the same time! Truly lovely pieces. One Major Pearl per jewelry, but really - do you need more?
-	// MinorPearl: Easy to lose, but stunning all the same. [c/C2E1FF:Minor Pearls] store one trigger effect, trading off any stats for being the only Minor jewel to store a trigger effect. You can power up the effect, too! Pearls are always in fashion - what's not to love?
-	// MajorOpal: Chromatic beauties, these are. A Major Opal is a simple stone, despite its colouration - twice the sub stats, no main stat. Every clean cut on these gives upgrades two of the sub stats. Simple, easy, striking and gorgeous. One per jewelry - you'd be too interesting with more.
-	// MinorCat: Aha! A [c/31509B:Minor Cat's Eye] is a wonderful trinket. They are imbued with the power of a material - offering both a half-boon to the material AND offering a half-stack of the material's first bonus; while lacking the normal sub stats of a plain jewel, they offer a unique tradeoff. No sub stats, but who can say no to an easy bonus? Not many.
-	// MajorCat: Oh, goodness! [c/31509B:Major Cat's Eyes] are spectacular. They offer the full strength of a material, immediately granting you its 1-set bonus TWICE - once normally and one stacked bonus - alongside its normal major stat. Truly these are one of a kind. Did I mention both this and its Minor counterpart offers as many stacks of the 1-set bonus as you can find?
-	// MinorCursed: Ah, [c/9152AF:Minor Cursed Jewels]. These stones are curious in their effect. Instead of simply granting positive stats, Cursed jewels offer negative stats - however, this negativity offers a multiplicative bonus to your positive stats. These push the limits of certain stats, but demerit others. Are you willing to take their risk? Unlike their Major counterpart, they can only have two negative stats at once.
-	// MajorCursed: Not often you see a [c/9152AF:Major Cursed Jewel]. They offer massive upside and large downside; their negative stats benefit your positive stats, and are upgraded accordingly. More finnicky than the normal jewel, but offers a precise amount of power few jewels can give. Upwards of four stats can be negative on these - including the major stat - with boons to follow.
-	// MajorSoulstone: Macabre in their beauty; [c/8c5656:Major Soul Stones] offer horror...for your enemies. They offer you strong offense, though - these stones call upon the veil between, letting a soul through if you choose to let it. This soul will enact wrath on the strongest nearby enemy, with a debilitating affliction to boot. I love jewels, but I keep my eyes on these.
-	// MinorSoulstone: Pulsating and still, [c/8c5656:Minor Soul Stones] call upon dead and horrified to kill and horrify. Weaker than their Major counterparts, these nevertheless spawn souls which chase the strongest nearby foe. They take longer to debuff, but ultimately offer the same strength.
-	// MajorSpectrolite: "[c/AABBCD:Major Spectrolite] is my least favorite to work with. Darn things keep moving around...because their goal to support you. They grant you a little helper which gives you a nice boon occasionally. Please, don't bring too many of these. They're a hassle."
-	// MinorSpectrolite: Much like their larger variant, [c/AABBCD:Minor Spectrolite] grant you a small helper to give you a boon. They're slightly weaker, but no less annoying to work with.
+	MajorJewel: 啊，一颗主要宝石。这类宝石拥有更多切割次数、一个能为你的武器增添变化的触发效果，还能同时容纳四个次要属性。不过，每件首饰只能镶嵌一颗。就我个人而言，它们也是很棒的镇纸。
+	MinorJewel: 一颗小巧的次级宝石。虽然不如主要宝石强大，但更容易获得，而且每件首饰可以镶嵌任意数量。同样，次要属性上限较低，最多两个，也没有触发效果，但仍然非常实用。
+	ImpureMajor: 我看到了一颗[c/AAAAAA:不纯主要宝石]。“不纯”有时是坏事，但在这里要看你怎么理解。这些罕见变种与主要宝石相同，只有两点区别：它们可以随机获得任何职业的任何属性，而且升级幅度很不稳定。有时几乎没有提升，有时却会大幅增强。
+	ImpureMinor: "[c/AAAAAA:不纯次级宝石]，嗯？和它的主要宝石兄弟很像，其功能与普通次级宝石相同，但没有属性限制，升级幅度也更加多变。如果你想要某种非常特殊的属性组合，它很合适；而且那变幻的色彩确实绚丽。"
+	MajorLucky: "[c/AAFFAA:主要幸运玉]，我个人的最爱之一。每颗都能提供少量运气，虽然不多，但总归有，而且各方面都更好用。切割？更便宜、更容易。从首饰中取出？毫无风险。属性升级？效果更好。除了这些优点，它就是另一颗主要宝石，有什么理由不喜欢呢？"
+	MinorLucky: 没有什么能比得上[c/AAFFAA:次级幸运玉]。它就像护身符，而且是字面意义上的幸运。随身携带可增加少量运气，切割更容易、更便宜，从首饰中取出也很轻松，属性效果还略强一些。就是把次级宝石抛光得更出色——这个双关完全是故意的。
+	MajorMoonstone: "[c/9999AA:主要月光石]？真漂亮。与普通宝石不同，它会召唤几件武器与你并肩作战。武器种类很多，斧头、巨龙、弩……我记不清了，但都很实用，而且宝石本身还如此美丽。"
+	PureAmber: 你真幸运。[c/DF7A02:纯净琥珀]是如此珍贵。别问原理，我也不知道，但你可以把饰品嵌入这颗宝石。不论大小都放得下。再将宝石镶进一件漂亮的首饰，你就能获得那件饰品的增益。完全不需要抛光！这种宝石真是宝贝。不过，每件首饰只能镶嵌一颗。
+	FullAmber: "[c/DF7A02:充盈琥珀]，一种不那么纯净的琥珀。它的美丽依然几乎无与伦比，但其中已经注入了一件饰品的精华。据我所知，世界会影响其中的饰品，所以你可能得到一些好东西。除此之外，它与纯净琥珀相同：不能切割，每件首饰只能镶嵌一颗。"
+	MajorGelid: "[c/AD01C4:主要冰寒宝石]，没错。它们确实很奇特：切割、升级等操作都要容易得多，简直能在你手中随意塑形。但相应地，它们的效果也弱得多，而且需要凝胶来强化。原理是什么？我不知道，我只是喜欢它们的外观。哦，每件首饰也只能镶嵌一颗。主要宝石就是主要宝石，不管是不是用凝胶做的。"
+	MinorGelid: 一颗小巧的[c/AD01C4:次级冰寒宝石]。珍贵而含蓄，真讨人喜欢。和它的主要宝石姐妹一样，切割、升级和移动都容易得多，但效果也不如普通宝石强劲。用凝胶制成的宝石，终究没有那么坚固，对吧？
+	AncientMajor: 哦，天哪。[c/9D9D9D:远古主要宝石]？太令人兴奋了！我都不忍心冒险加工……可惜它不是我的。这些珍宝的升级次数较少，切割难度也高得多，但每次成功的提升都极为可观。主要属性会提升两次，还会升级一个随机次要属性，每次如此。我认为值得冒险。和其他主要宝石一样，每件首饰只能镶嵌一颗。
+	AncientMinor: 太惊艳了！[c/9D9D9D:远古次级宝石]也绝不容小觑。我承认，它们更难加工，失败率更高，最大切割次数也更少。但每次强化时，主要属性都会提升两次，并升级一个次要属性。每一次都是如此！太不可思议了，聚会上的每个人都会谈论它。
+	MajorPearl: 人人都爱经典的[c/C2E1FF:主要珍珠]！这些美丽的宝石不储存属性，而是同时储存三种不同的触发效果。不过，你仍然可以抛光它们，同时强化触发效果！真是漂亮的宝贝。每件首饰只能镶嵌一颗主要珍珠，但说真的，你还需要更多吗？
+	MinorPearl: 容易弄丢，却同样美丽。[c/C2E1FF:次级珍珠]储存一种触发效果，舍弃所有属性，却因此成为唯一能储存触发效果的次级宝石。你也可以强化这个效果！珍珠永不过时，有什么理由不喜欢呢？
+	MajorOpal: 真是色彩变幻的美物。主要欧泊虽然颜色绚丽，结构却很简单：次要属性翻倍，没有主要属性。每次利落切割都会升级两个次要属性。简单、容易、醒目而华丽。每件首饰限一颗，再多你就未免太抢眼了。
+	MinorCat: 啊哈！[c/31509B:次级猫眼石]是件美妙的饰物。它蕴含一种材料的力量，既能提供该材料的一半增益，又能提供半层该材料的第一项套装加成。它没有普通宝石的次要属性，却提供了独特的取舍。没有次要属性，但谁能拒绝轻松获得的加成呢？可没多少人。
+	MajorCat: 哦，天哪！[c/31509B:主要猫眼石]太出色了。它们能提供材料的全部力量，除了正常的主要属性外，还会立刻让你两次获得1套装加成：一次普通加成，一次额外套装加成，真正独一无二。我提过它和次级猫眼石都能叠加任意层数的1套装加成吗？
+	MinorCursed: 啊，[c/9152AF:次级诅咒宝石]。这些宝石的效果很有趣。它们不只提供正面属性，还会提供负面属性；但这些负面效果会按乘算方式增强你的正面属性。它们能将某些属性推至极限，同时削弱其他属性。你愿意承担风险吗？与主要版本不同，它们最多只能同时拥有两个负面属性。
+	MajorCursed: "[c/9152AF:主要诅咒宝石]可不多见。它们收益巨大，代价也不小；负面属性会增强你的正面属性，并随之升级。它们比普通宝石更难驾驭，却能提供其他宝石难以企及的精确强化。最多可有四个属性变为负面，包括主要属性，随之而来的则是强大增益。"
+	MajorSoulstone: 美丽中透着诡异；[c/8c5656:主要灵魂石]带来恐怖……给你的敌人。不过，它为你提供的是强大的攻势：这些宝石能叩响两界之间的帷幕，只要你允许，就能让一个灵魂穿越而来。这个灵魂会向附近最强大的敌人宣泄怒火，并附加一种削弱性的折磨。我热爱宝石，但对它们总会多留一个心眼。
+	MinorSoulstone: "[c/8c5656:次级灵魂石]静静脉动，召唤亡者带来杀戮与恐惧。它们比主要版本弱，但同样能生成追逐附近最强敌人的灵魂。附加减益需要更长时间，但最终能提供相同的强度。"
+	MajorSpectrolite: "[c/AABBCD:主要光谱石]是我最不喜欢加工的宝石。这些可恶的东西总是动来动去……因为它们想帮助你。它们会给你一个小助手，定期提供不错的增益。拜托，别带太多过来，它们实在难伺候。"
+	MinorSpectrolite: 和较大的版本很像，[c/AABBCD:次级光谱石]也会给你一个小助手来提供增益。它们稍弱一些，但加工起来同样烦人。
 }
 
 Idle: {
-	// 0: Anything else you'd like to check on?
-	// 1: Let me know when you're good to go, I've got some polishing to do.
-	// 2: Take your time. I've no complaints about getting to see more spectacular stones.
+	0: 还想检查别的吗？
+	1: 准备好了就告诉我，我还有些抛光工作要做。
+	2: 慢慢来。能欣赏更多漂亮的宝石，我求之不得。
 }

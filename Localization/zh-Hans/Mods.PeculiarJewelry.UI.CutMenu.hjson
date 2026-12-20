@@ -10,18 +10,21 @@ Name: 珠宝切割
 Cut: 切割
 Support: 支持
 MissingJewel: "[c/ff0000:缺少]珠宝！"
-NoCuts: "[c/ff0000:珠宝无法进一步]切割！"
-NoCoins: "{NotEnough} [c/ff0000:金币]！"
-NoDust: "{NotEnough} [i:{0}] [c/ff0000:闪粉]！"
+NoCuts:
+	'''
+	[c/ff0000:珠宝无法进一步]切割！
+	'''
+NoCoins: "{$NotEnough} [c/ff0000:金币]！"
+NoDust: "{$NotEnough} [i:{0}] [c/ff0000:闪粉]！"
 NotEnough: 不够
 # The above is used for "Not enough Radiant Echo"
 SuccessfulCut: 切割[c/00FF00:成功！]
 FailedCut: 切割[c/FF0000:失败。]
-/* Help:
+Help:
 	'''
-	[c/189DE3:Jewel Cutting] is nice and simple.
-	Each cut has a chance to succeed - shown on the left - and each successful cut will improve the jewel by a certain amount.
-	[c/189DE3:The Major stat] will always get +1 strength per successful cut, no matter what.
-	[c/189DE3:Every 4 successful cuts], a random sub stat will be added, or upgraded if the sub slots are full.
-	You can use a variety of [c/189DE3:support items] to supplement cuts, such as increasing success chance or removing price.
-	''' */
+	[c/189DE3:宝石切割]非常简单。
+	每次切割都有成功几率，显示在左侧；每次成功切割都会在一定程度上强化宝石。
+	无论如何，[c/189DE3:主要属性]每次成功切割都会增加1点强度。
+	[c/189DE3:每成功切割4次]，就会添加一个随机次要属性；若次要属性栏已满，则会升级其中一个属性。
+	你可以使用各种[c/189DE3:辅助物品]来协助切割，例如提高成功几率或免除费用。
+	'''
