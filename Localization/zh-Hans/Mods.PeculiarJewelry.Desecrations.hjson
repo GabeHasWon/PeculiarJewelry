@@ -52,7 +52,7 @@ DeathMineDesecration: {
 
 BossHealDesecration: {
 	Name: 老板恢复生命
-	Description: 老板在生命值达到2/3和1/3时会恢复其最大生命值的25%
+	Description: Boss 会恢复最大生命值的25%，分别在其生命值降至2/3和1/3时触发
 }
 
 DebuffNPCDesecration: {

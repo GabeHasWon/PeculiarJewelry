@@ -4,11 +4,11 @@ Effects: 效果
 Result: 结果
 Combine: 合并！
 Shard: 碎片残片
-/* Help:
+Help:
 	'''
-	[c/DDB04A:Superimposition] requires two similar jewels. Specifically, they need the following:
-	The same cut count, tier, type (Major or Minor), successful cut count and major stat.
-	[c/DDB04A:The easy way to tell] is if both share a name, i.e. Major Stellar Jewel of Diligence +6, then they're able to be superimposed.
-	[c/DDB04A:Superimposition], specifically, allows you to combine two jewels and choose a couple of their aspects in order to get a more specialized jewel easily. 
-	You can guarantee 1 (minor) or 2 (major) sub stats, and an additional one with a [c/DDB04A:Sub Shard].
-	''' */
+	[c/DDB04A:叠加]需要两颗相似的宝石。具体来说，它们必须具备：
+	相同的切割次数、级别、类型（主要或次级）、成功切割次数和主要属性。
+	[c/DDB04A:最简单的判断方法]是看两者是否同名，例如“主要星界勤勉宝石 +6”；同名即可叠加。
+	[c/DDB04A:叠加]可以把两颗宝石合并，并选择它们的部分特点，轻松获得更有针对性的宝石。
+	你可以确保保留 1 个（次级）或 2 个（主要）次要属性，并使用[c/DDB04A:次要碎片]额外保留一个。
+	'''

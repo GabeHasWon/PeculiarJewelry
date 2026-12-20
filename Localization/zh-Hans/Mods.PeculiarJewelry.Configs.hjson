@@ -22,7 +22,7 @@ JewelryStatConfig: {
 				Config: {
 					StatConfigHeader: "[i:PeculiarJewelry/MinorJewel] 具体属性配置"
 					DesecrationHeader: "[i:1274] 亵渎之路配置"
-					// RareStats: Mods. Peculiar Jewelry. Config. Rare Stats Header
+					RareStats: 稀有属性配置
 				}
 			}
 		}
@@ -170,36 +170,36 @@ JewelryStatConfig: {
 
 	ToleranceStrength: {
 		Label: 容忍之强
-		Tooltip: ""
+		Tooltip: 控制每次升级对增益强化、减益弱化和最大呼吸时间的提升。
 	}
 
 	SoulAgonyStrength: {
-		// Label: Soul Agony Strength
-		// Tooltip: ""
+		Label: 灵魂痛苦强度
+		Tooltip: ""
 	}
 
 	SoulTortureStrength: {
-		// Label: Soul Torture Strength
-		// Tooltip: ""
+		Label: 灵魂折磨强度
+		Tooltip: ""
 	}
 
 	SoulGriefStrength: {
-		// Label: Soul Grief Strength
-		// Tooltip: ""
+		Label: 灵魂悲恸强度
+		Tooltip: ""
 	}
 
 	SoulSacrificeStrength: {
-		// Label: Soul Sacrifice Strength
-		// Tooltip: ""
+		Label: 灵魂献祭强度
+		Tooltip: ""
 	}
 
 	SoulPlagueStrength: {
-		// Label: Soul Plague Strength
-		// Tooltip: ""
+		Label: 灵魂瘟疫强度
+		Tooltip: ""
 	}
 
 	SoulBetrayalStrength: {
-		// Label: Soul Betrayal Strength
-		// Tooltip: ""
+		Label: 灵魂背叛强度
+		Tooltip: ""
 	}
 }

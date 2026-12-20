@@ -124,71 +124,71 @@ Tolerance: {
 }
 
 Amber: {
-	// DisplayName: Crystallization
-	// Description: Gain the effects of {0} when worn
+	DisplayName: 结晶
+	Description: 佩戴时获得{0}的效果
 }
 
 MoonstoneSword: {
-	// DisplayName: the Ancient Sword
-	// Description: Gain {0} sword to fight alongside you
+	DisplayName: 远古之剑
+	Description: 获得{0}把与你并肩作战的剑
 }
 
 SoulAgony: {
-	// DisplayName: Agony
-	// Description: Haunted enemies take double damage temporarily
+	DisplayName: 痛苦
+	Description: 被怨灵缠身的敌人暂时受到双倍伤害
 }
 
 SoulGrief: {
-	// DisplayName: Grief
-	// Description: Haunted enemies heal players for a short period
+	DisplayName: 悲恸
+	Description: 被怨灵缠身的敌人在短时间内为玩家恢复生命
 }
 
 SoulSacrifice: {
-	// DisplayName: Sacrifice
-	// Description: Haunted enemies lose life proportional to max health
+	DisplayName: 献祭
+	Description: 被怨灵缠身的敌人按最大生命值的比例损失生命
 }
 
 SoulBetrayal: {
-	// DisplayName: Betrayal
-	// Description: Haunted enemies can cause nearby enemies to explode on death
+	DisplayName: 背叛
+	Description: 被怨灵缠身的敌人死亡时可使附近的敌人爆炸
 }
 
 SoulPlague: {
-	// DisplayName: Plague
-	// Description: Haunted enemies move significantly slower
+	DisplayName: 瘟疫
+	Description: 被怨灵缠身的敌人移动速度显著降低
 }
 
 SoulTorture: {
-	// DisplayName: Torture
-	// Description: Haunted enemies deal significantly less damage
+	DisplayName: 折磨
+	Description: 被怨灵缠身的敌人造成的伤害显著降低
 }
 
 SpectroliteFairy: {
-	// DisplayName: Whimsy
-	// Description: A fairy follows you, healing you occasionally
+	DisplayName: 奇想
+	Description: 一只妖精跟随你，并定期为你恢复生命
 }
 
 SpectroliteBeetle: {
-	// DisplayName: Stability
-	// Description: A beetle follows you, reducing incoming damage when guarding you
+	DisplayName: 稳固
+	Description: 一只甲虫跟随你，在守护你时降低受到的伤害
 }
 
 SpectroliteCactus: {
-	// DisplayName: Thorns
-	// Description: A friendly cactus orbits you, redirecting incoming damage into attackers and healing you proportionally
+	DisplayName: 荆棘
+	Description: 一株友好的仙人掌绕你旋转，将受到的伤害反弹给攻击者，并按比例为你恢复生命
 }
 
 SpectroliteSlime: {
-	// DisplayName: Joy
-	// Description: A heart slime holds on to you, taking a certain amount of damage before you take any
+	DisplayName: 欢愉
+	Description: 一只爱心史莱姆依附着你，在你受到伤害前先承受一定量的伤害
 }
 
 SpectroliteKitten: {
-	// DisplayName: Calm
-	// Description: A kitten follows you, increasing your life regen until you get hit
+	DisplayName: 平静
+	Description: 一只小猫跟随你，提高你的生命再生，直到你受到攻击
 }
 
 SpectroliteCreeper: {
-	// DisplayName: Observation
-	// Description: A creeper orbits you, blocking a limited amount of projectiles
+	DisplayName: 观察
+	Description: 一只爬行者绕你旋转，可阻挡数量有限的射弹
 }
